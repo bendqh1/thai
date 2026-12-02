@@ -5,6 +5,11 @@ SENDER
 
 ## Terms
 
+* รับเข้าระบบ == received in the system
+* ระหว่างขนส่ง == during transportation (while; in delivery)
+* นำจ่าย == delivery
+* ออกไปนำจ่าย == to deliver
+* นำจ่ายสำเร็จ == delivery completed
 * ของ
 * พัสดุ
 * ของไปส่ง
