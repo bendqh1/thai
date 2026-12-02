@@ -5,11 +5,19 @@ SENDER
 
 ## Terms
 
+* ชั้นวางของ
+* ชั้นวาง
+* โต๊ะ
+* ล็อกเกอร์
+* บนโต๊ะ
+* ในชั้นวาง
+* ในล็อกเกอร์
 * รับเข้าระบบ == received in the system
 * ระหว่างขนส่ง == during transportation (while; in delivery)
 * นำจ่าย == delivery
 * ออกไปนำจ่าย == to deliver
 * นำจ่ายสำเร็จ == delivery completed
+* หมายเลขสิ่งของ == package number
 * ของ
 * พัสดุ
 * ของไปส่ง
@@ -23,16 +31,8 @@ SENDER
 * Total == รวมทั้งสิ้น
 * Shock-absorbing material == วัสดุกันกระแทก
 * Box wrapping cost == ค่าหุ้มหอกล่อง
-
-## Putting things
-
-* ชั้นวางของ
-* ชั้นวาง
-* โต๊ะ
-* ล็อกเกอร์
-* บนโต๊ะ
-* ในชั้นวาง
-* ในล็อกเกอร์
+* กรอกหมายเลขสิ่งของ == enter package number
+* กรุณาตรวจสอบความถูกต้องของหมายเลขสิ่งของ == please enter correctness of package number
 
 ## Questions
 
