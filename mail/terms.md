@@ -1,10 +1,3 @@
-<pre>
-SENDER
-      RECEIVER
-</pre>
-
-## Terms
-
 * ชั้นวางของ
 * ชั้นวาง
 * โต๊ะ
