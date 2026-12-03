@@ -26,6 +26,8 @@
 * Box wrapping cost == ค่าหุ้มหอกล่อง
 * กรอกหมายเลขสิ่งของ == enter package number
 * กรุณาตรวจสอบความถูกต้องของหมายเลขสิ่งของ == please enter correctness of package number
+* ดูสถานะรายการสั่งซื้อ == View oroder status
+* กลับสู่หน้าหลัก == Back to main page
 
 ## Questions
 
